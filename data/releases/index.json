@@ -1,6 +1,26 @@
 {
   "releases": [
     {
+      "n": 62,
+      "releasedAt": "2026-12-05T07:58:16.431Z",
+      "note": "Automatic daily release: prices through 2026-12-04; 22 books, 9 expedition worlds, 10 race worlds, 6 structure sites, 918 settled questions"
+    },
+    {
+      "n": 61,
+      "releasedAt": "2026-12-05T06:01:14.098Z",
+      "note": "Automatic daily release: prices through 2026-12-03; 22 books, 9 expedition worlds, 10 race worlds, 6 structure sites, 918 settled questions"
+    },
+    {
+      "n": 60,
+      "releasedAt": "2026-12-04T08:01:07.236Z",
+      "note": "Automatic daily release: prices through 2026-12-03; 22 books, 9 expedition worlds, 10 race worlds, 6 structure sites, 914 settled questions"
+    },
+    {
+      "n": 59,
+      "releasedAt": "2026-12-04T06:01:02.729Z",
+      "note": "Automatic daily release: prices through 2026-12-02; 22 books, 9 expedition worlds, 10 race worlds, 6 structure sites, 914 settled questions"
+    },
+    {
       "n": 58,
       "releasedAt": "2026-12-03T07:55:34.568Z",
       "note": "Automatic daily release: prices through 2026-12-02; 22 books, 9 expedition worlds, 10 race worlds, 6 structure sites, 913 settled questions"
