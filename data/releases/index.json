@@ -1,6 +1,11 @@
 {
   "releases": [
     {
+      "n": 70,
+      "releasedAt": "2026-12-12T07:56:43.670Z",
+      "note": "Automatic daily release: prices through 2026-12-11; 22 books, 9 expedition worlds, 10 race worlds, 6 structure sites, 934 settled questions"
+    },
+    {
       "n": 69,
       "releasedAt": "2026-12-11T07:53:55.125Z",
       "note": "Automatic daily release: prices through 2026-12-10; 22 books, 9 expedition worlds, 10 race worlds, 6 structure sites, 934 settled questions"
